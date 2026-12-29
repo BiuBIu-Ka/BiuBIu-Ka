@@ -1,33 +1,31 @@
-<!-- 动态标题与打字机效果 -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=4000&pause=1000&color=00FF9D&center=true&vCenter=true&width=1000&height=80&lines=Hi+%F0%9F%91%8B+I'm+BiuBiu_Ka;Python%2FNode+FullStack+Developer;React+Native%2FVue%2FElectron+Specialist" alt="动态标题">
-</div>
+# BiuBIu-Ka
 
-<!-- 炫光分隔条 -->
-<img src="https://raw.githubusercontent.com/DataScyther/DataScyther/main/assets/neon-divider.gif" width="100%">
+**全栈开发者 · Full-stack developer**  
+跨平台桌面应用、设备通信与自动化工具
 
-<!-- 动态3D技术栈球体 -->
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,react,vue,electron,js,ts,html,css&theme=dark&perline=5" alt="技术栈图标">
-  <br>
-  <a href="https://threejs.org/">
-    <img src="https://raw.githubusercontent.com/DataScyther/DataScyther/main/assets/rotating-tech-sphere.gif" width="300" alt="3D技术球体">
-  </a>
-</div>
+我喜欢把调试中反复执行的操作做成小工具。最近在开发 Pulse MQTT，让设备联调时常用的指令、收发记录和定时任务都能在一个窗口里管理。
 
----
+[个人网站](https://biubiu-ka.github.io/) · [邮件联系](mailto:2747639460@qq.com) · [全部仓库](https://github.com/BiuBIu-Ka?tab=repositories)
 
-<!-- 动态数据统计卡片 -->
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=vision-friendly-dark&hide_border=true&count_private=true&include_all_commits=true" width="45%">
-</div>
+## 正在开发
 
-<!-- 流光分隔条 -->
-<img src="https://raw.githubusercontent.com/DataScyther/DataScyther/main/assets/cyberpunk-divider.gif" width="100%">
+### [Pulse MQTT](https://github.com/BiuBIu-Ka/pulse-mqtt)　·　Rust / Tauri / Vue / TypeScript
 
-<!-- 动态联系按钮 -->
-<div align="center">
-  <a href="mailto:2747639460@qq.com">
-    <img src="https://img.shields.io/badge/Email-00A98F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</div>
+一个面向设备开发与测试的 MQTT 桌面客户端。支持 MQTT 3.1.1 和 5.0，可以同时连接多个服务器，保存常用指令，并在断线后暂停发送任务。
+
+[下载安装包](https://github.com/BiuBIu-Ka/pulse-mqtt/releases/latest) · [快速上手](https://github.com/BiuBIu-Ka/pulse-mqtt#开始调试) · [反馈建议](https://github.com/BiuBIu-Ka/pulse-mqtt/issues)
+
+[![Pulse MQTT 实际运行界面](https://raw.githubusercontent.com/BiuBIu-Ka/pulse-mqtt/v0.1.0/docs/images/workspace.png)](https://github.com/BiuBIu-Ka/pulse-mqtt)
+
+## 其他项目
+
+| 项目 | 用途 | 技术 |
+| --- | --- | --- |
+| [DocxCheckAndGenerate](https://github.com/BiuBIu-Ka/DocxCheckAndGenerate) | 文档生成工具 | JavaScript |
+| [traffic_monitor](https://github.com/BiuBIu-Ka/traffic_monitor) | 记录服务器流量，达到设定阈值时自动关机 | Shell |
+
+## 常用技术
+
+- **桌面与移动端**　Tauri、Electron、React Native
+- **Web 开发**　Vue、TypeScript、Node.js
+- **工具与自动化**　Python、Rust、Shell、GitHub Actions
