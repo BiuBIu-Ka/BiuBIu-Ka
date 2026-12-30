@@ -5,7 +5,7 @@
 
 我喜欢把调试中反复执行的操作做成小工具。最近在开发 Pulse MQTT，让设备联调时常用的指令、收发记录和定时任务都能在一个窗口里管理。
 
-[个人网站](https://biubiu-ka.github.io/) · [邮件联系](mailto:2747639460@qq.com) · [全部仓库](https://github.com/BiuBIu-Ka?tab=repositories)
+[邮件联系](mailto:2747639460@qq.com) · [全部仓库](https://github.com/BiuBIu-Ka?tab=repositories)
 
 ## 正在开发
 
@@ -22,7 +22,6 @@
 | 项目 | 用途 | 技术 |
 | --- | --- | --- |
 | [DocxCheckAndGenerate](https://github.com/BiuBIu-Ka/DocxCheckAndGenerate) | 文档生成工具 | JavaScript |
-| [traffic_monitor](https://github.com/BiuBIu-Ka/traffic_monitor) | 记录服务器流量，达到设定阈值时自动关机 | Shell |
 
 ## 常用技术
 
